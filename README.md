@@ -18,4 +18,4 @@ https://app.stratonext.com.
 
 | Plugin | What it does |
 |---|---|
-| [`stratonext`](plugins/stratonext/) | Connects Claude Code to StratoNext: projects, tasks, approvals, environments, reports and assets, through the StratoNext MCP server. |
+| [`stratonext`](plugins/stratonext/) | Connects Claude Code to StratoNext: projects, tasks, approvals, environments, reports and assets, through the `stratonext` CLI. |
